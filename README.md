@@ -1,32 +1,63 @@
-[2025-12-24 13:54:25] >> SYSTEM ONLINE. LISTENING ON PORT 12345
-[2025-12-24 13:54:25] >> HOST IP: 10.85.55.200
-[2025-12-24 13:54:25] >> Log disimpan di: server_log.txt
-[2025-12-24 13:56:23] >> NEW CONNECTION: rocky [10.85.55.200]
-[2025-12-24 13:56:25] >> NEW CONNECTION: Grant [10.85.55.200]
-[2025-12-24 13:56:27] >> NEW CONNECTION: Orion [10.85.55.200]
-[2025-12-24 13:56:35] [CHAT] ([13:56:35] BROADCAST rocky): helloo
-[2025-12-24 13:57:23] [CHAT] ([13:57:23] BROADCAST Grant): yeah
-[2025-12-24 13:57:43] [CHAT] ([13:57:43] BROADCAST Grant): oik
-[2025-12-24 13:58:07] !! ERROR Grant: [WinError 10054] An existing connection was forcibly closed by the remote host
-[2025-12-24 13:58:07] << DISCONNECT: Grant
-[2025-12-24 13:58:09] !! ERROR Orion: [WinError 10054] An existing connection was forcibly closed by the remote host
-[2025-12-24 13:58:09] << DISCONNECT: Orion
-[2025-12-24 13:58:11] !! ERROR rocky: [WinError 10054] An existing connection was forcibly closed by the remote host
-[2025-12-24 13:58:11] << DISCONNECT: rocky
-[2025-12-24 14:01:22] >> NEW CONNECTION: Orion [10.85.55.200]
-[2025-12-24 14:01:24] >> NEW CONNECTION: Loki [10.85.55.200]
-[2025-12-24 14:01:26] >> NEW CONNECTION: Grant [10.85.55.200]
-[2025-12-24 14:01:39] [CHAT] ([14:01:39] BROADCAST Orion): Hello
-[2025-12-24 14:02:00] [CHAT] ([14:02:00] BROADCAST Loki): i wanna talk to you in private
-[2025-12-24 14:03:36] [CHAT] Orion -> Loki: what is it
-[2025-12-24 14:04:23] [CHAT] Loki -> Orion: nothing, just wanna do it
-[2025-12-24 14:05:14] !! ERROR Loki: [WinError 10054] An existing connection was forcibly closed by the remote host
-[2025-12-24 14:05:14] << DISCONNECT: Loki
-[2025-12-24 14:05:16] !! ERROR Orion: [WinError 10054] An existing connection was forcibly closed by the remote host
-[2025-12-24 14:05:16] << DISCONNECT: Orion
-[2025-12-24 14:05:18] !! ERROR Grant: [WinError 10054] An existing connection was forcibly closed by the remote host
-[2025-12-24 14:05:18] << DISCONNECT: Grant
-[2025-12-26 20:38:40] >> SYSTEM ONLINE. LISTENING ON PORT 12345
-[2025-12-26 20:38:40] >> HOST IP: 192.168.100.10
-[2025-12-26 20:38:40] >> Log disimpan di: server_log.txt
-[2025-12-26 20:40:26] >> NEW CONNECTION: asd [192.168.100.10]
+👾 HackerChat (Python Socket Programming)
+
+Proyek ini adalah aplikasi Chatting Client-Server berbasis GUI (Tkinter) yang dibuat menggunakan Python. Aplikasi ini mendukung komunikasi jaringan lokal (LAN) dengan tema antarmuka "Hacker/Terminal".
+
+🚀 Fitur Utama
+
+Sisi Server (Server_UAS.py)
+
+-Multi-threaded: Mampu menangani banyak client sekaligus.
+
+-Real-time Monitoring: Menampilkan log aktivitas dan daftar client yang terhubung secara real-time.
+
+-Auto IP Detection: Otomatis mendeteksi IP LAN laptop server untuk kemudahan koneksi.
+
+-Broadcasting & Routing: Mendukung pengiriman pesan ke semua (Broadcast) atau personal (Private).
+
+-Log System: Mencatat aktivitas chat ke GUI dan file eksternal (server_log.txt).
+
+Sisi Client (Client_UAS.py)
+
+-Hacker Theme UI: Antarmuka hitam-hijau neon dengan font Monospace.
+
+-Client Discovery: Sidebar otomatis menampilkan daftar user lain yang online.
+
+-Broadcast & Private Message:
+
+-Ketik ALL pada target untuk Broadcast.
+
+-Klik nama user di list untuk Private Chat.
+
+-Network Metrics: Menampilkan RTT (Round Trip Time) dalam milidetik (ms) untuk analisis latensi.
+
+-ASCII Conversion: Fitur eksperimental untuk melihat representasi kode ASCII dari pesan.
+
+🛠️ Prasyarat (Requirements)
+
+Python 3.x
+
+Tkinter (Biasanya sudah terinstall otomatis dengan Python)
+
+Koneksi LAN (WiFi/Hotspot yang sama) untuk pengujian antar laptop.
+
+▶️ Cara Menjalankan
+
+1. Jalankan Server
+
+Buka terminal dan jalankan:
+
+python Server_UAS.py
+
+pencet "INITIALIZE SYSTEM" lalu Catat IP yang muncul di pojok kanan atas aplikasi server (misal: 192.168.1.10).
+
+
+2. Jalankan Client
+
+Buka terminal baru (bisa di laptop yang sama atau laptop berbeda) dan jalankan:
+
+python Client_UAS.py
+
+
+3.Masukkan Nama ID kamu dan IP Server yang tertera pada langkah 1.
+
+4.disini kamu bisa menggunakannya untuk chat secara pribadi, ataupun ke semua sekaligus.
