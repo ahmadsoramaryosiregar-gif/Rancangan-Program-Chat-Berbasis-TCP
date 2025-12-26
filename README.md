@@ -60,4 +60,4 @@ python Client_UAS.py
 
 3.Masukkan Nama ID kamu dan IP Server yang tertera pada langkah 1.
 
-4.disini kamu bisa menggunakannya untuk chat secara pribadi, ataupun ke semua sekaligus.
+4.disini kamu bisa menggunakannya untuk chat secara pribadi, ataupun ke semua sekaligus. 
